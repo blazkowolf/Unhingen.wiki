@@ -1,7 +1,7 @@
-* [2D]()
-* [3D]()
+* [Graphics]()
 * [Input]()
 * [Audio]()
-* [Phys2D]()
-* [Phys3D]()
+* [Phys]()
+  * [2D]()
+  * [3D]()
 * more to come
